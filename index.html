@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - E-Commerce</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <div class="logo">
+        <h2>ShopEase</h2>
+    </div>
+
+    <nav>
+
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="icons">
+
+        <input type="text"
+        id="search"
+        placeholder="Search Product">
+
+        <button id="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Welcome To ShopEase</h1>
+
+        <p>
+            Best Quality Products With Amazing Prices.
+        </p>
+
+        <a href="#products">
+            Shop Now
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= CATEGORY ================= -->
+
+<section class="category">
+
+<h2>Categories</h2>
+
+<div class="buttons">
+
+<button class="filter-btn" data-category="all">
+All
+</button>
+
+<button class="filter-btn" data-category="Shoes">
+Shoes
+</button>
+
+<button class="filter-btn" data-category="Watch">
+Watch
+</button>
+
+<button class="filter-btn" data-category="Headphone">
+Headphone
+</button>
+
+<button class="filter-btn" data-category="Laptop">
+Laptop
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+
+<section id="products">
+
+<h2 class="title">
+Our Products
+</h2>
+
+<div id="product-container">
+
+<!-- Products JavaScript se aayenge -->
+
+</div>
+
+</section>
+
+<!-- ================= CART ================= -->
+
+<div id="cart">
+
+<h2>Your Cart</h2>
+
+<div id="cart-items">
+
+</div>
+
+<h3>
+
+Total :
+$<span id="total">0</span>
+
+</h3>
+
+<button id="clear-cart">
+
+Clear Cart
+
+</button>
+
+</div>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name">
+
+<input
+type="email"
+placeholder="Email">
+
+<textarea
+placeholder="Message">
+</textarea>
+
+<button>
+
+Send
+
+</button>
+
+</form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 ShopEase.
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
